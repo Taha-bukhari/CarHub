@@ -11,6 +11,14 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "carimagesapi.com",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
